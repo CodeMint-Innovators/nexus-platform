@@ -1,0 +1,10 @@
+{
+  "framework": "nextjs",
+  "buildCommand": "npm run build",
+  "outputDirectory": ".next",
+  "installCommand": "npm install",
+  "env": {
+    "NEXT_PUBLIC_SUPABASE_URL": "https://myjqlyhndmyrcigupybw.supabase.co",
+    "NEXT_PUBLIC_SUPABASE_ANON_KEY": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Im15anFseWhuZG15cmNpZ3VweWJ3Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzM1Mjk0NTUsImV4cCI6MjA4OTEwNTQ1NX0.Mk-JLgQsWd_FA_mAeCQFxS7ior88wHiuiJN4J0wrLM4"
+  }
+}
